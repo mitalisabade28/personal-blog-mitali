@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.5; padding: 20px; max-width: 600px; margin: auto; }
+        header { background: #333; color: white; padding: 10px; text-align: center; }
+        section { border-bottom: 1px solid #ccc; padding: 10px 0; }
+        h2 { color: #2c3e50; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>MITALI SABDE</h1>
+    <p>Academic Year: 2025-2026</p>
+</header>
+
+<section>
+    <h2>1. About Me</h2>
+    <p>I am a student passionate about Open Source Technology and Web Development.</p>
+</section>
+
+<section>
+    <h2>2. Education</h2>
+    <p><strong>Course:</strong>  Diploma in Computer Engineering</p>
+    <p><strong>Institute:</strong> GOVERNMENT POLYTECHNIC PUNE</p>
+</section>
+
+<section>
+    <h2>3. Projects</h2>
+    <ul>
+        <li>GitHub Hosted Personal Blog (This Site)</li>
+        <li>Simple Portfolio Design</li>
+    </ul>
+</section>
+
+<section>
+    <h2>4. Skills</h2>
+    <p>HTML5, CSS3, Git, and GitHub Deployment.</p>
+</section>
+
+<section>
+    <h2>5. Contact</h2>
+    <p>Email: mitalisabdemail.com | GitHub: mitalisabde28</p>
+</section>
+
+<footer>
+    <center><p>&copy; 2026 Hosted on GitHub Pages</p></center>
+</footer>
+
+</body>
+</html>
